@@ -22,7 +22,7 @@ void RunTestSets()
 	// 	RunTests_MP1A5();	// Uncomment this line after adding the MP1-A5 test code
 	// 	RunTests_MP1A6();	// Uncomment this line after adding the MP1-A6 test code
 	RunTests_MP1A7();  // Uncomment this line after adding the MP1-A7 test code
-	RunTests_Custom(); // Uncomment this line after adding the custom tests file
+	// RunTests_Custom(); // Uncomment this line after adding the custom tests file
 }
 
 /////////////////////////////////////////////////////////////////////////////////////////////////

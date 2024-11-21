@@ -13,12 +13,12 @@ void RunTests_MP1A7();
 // YOU MAY COMMENT THESE OUT TEMPORARILY to disable certain test sets while you work.
 // For every assignment submission, all test sets must be enabled.
 //
-// #define ENABLE_TestSet_MP1A7_MatrixConstruction
-// #define ENABLE_TestSet_MP1A7_MatrixAccessors
-// #define ENABLE_TestSet_MP1A7_MatrixMutators
-// #define ENABLE_TestSet_MP1A7_MatrixStaticCreates
-// #define ENABLE_TestSet_MP1A7_MatrixTransforms
-// #define ENABLE_TestSet_MP1A7_MatrixAppends
+#define ENABLE_TestSet_MP1A7_MatrixConstruction
+#define ENABLE_TestSet_MP1A7_MatrixAccessors
+#define ENABLE_TestSet_MP1A7_MatrixMutators
+#define ENABLE_TestSet_MP1A7_MatrixStaticCreates
+#define ENABLE_TestSet_MP1A7_MatrixTransforms
+#define ENABLE_TestSet_MP1A7_MatrixAppends
 
 
 //-----------------------------------------------------------------------------------------------
