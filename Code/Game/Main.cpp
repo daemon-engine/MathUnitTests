@@ -12,6 +12,9 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+BitmapFont*            g_theBitmapFont = nullptr; // Created and owned by the App
+
+
 //-----------------------------------------------------------------------------------------------
 void RunTestSets()
 {
