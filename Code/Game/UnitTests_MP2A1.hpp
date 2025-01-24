@@ -2,7 +2,7 @@
 // UnitTests_MP2A1.hpp
 //
 #include "Game/GameCommon.hpp"
-#include "Game/UnitTests_MP1A6.hpp" // Uses any or all #defines and dependencies from prior tests
+#include "Game/UnitTests_MP1A7.hpp" // Uses any or all #defines and dependencies from prior tests
 
 
 //-----------------------------------------------------------------------------------------------
