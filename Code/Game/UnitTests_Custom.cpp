@@ -1,6 +1,6 @@
-//-----------------------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------------------------
 // UnitTests_Custom.cpp
-//
+//----------------------------------------------------------------------------------------------------
 // YOU MAY CHANGE anything in this file.  Make sure your "RunTestSet()" commands at the bottom
 //	of the file in RunTest_Custom() all pass "false" for their first argument (isGraded).
 //

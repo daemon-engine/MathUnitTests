@@ -1,6 +1,7 @@
 //-----------------------------------------------------------------------------------------------
 // UnitTests_MP1A7.hpp
 //
+#pragma once
 #include "Game/GameCommon.hpp"
 #include "Game/UnitTests_MP1A4.hpp" // Uses any or all #defines and dependencies from MP1-A1
 
