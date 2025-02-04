@@ -1,5 +1,6 @@
 /.idea/
 /.vs/
+/.qodo/
 /[Tt]emporary/
 
 # Prerequisites
@@ -67,5 +68,3 @@
 *.exe
 *.out
 *.app
-
-.qodo
