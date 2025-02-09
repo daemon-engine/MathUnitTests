@@ -42,7 +42,7 @@ void RunTests_MP2A2();
 
 #define Mat44_Transpose								Transpose
 #define Mat44_GetOrthonormalInverse					GetOrthonormalInverse
-#define Mat44_Orthonormalize_IFwd_JLeft_KUp			Orthonormalize_XFwd_YLeft_ZUp
+#define Mat44_Orthonormalize_IFwd_JLeft_KUp			Orthonormalize_IFwd_JLeft_KUp
 #define Mat44_CreateOrthoProjection					MakeOrthoProjection
 #define Mat44_CreatePerspectiveProjection			MakePerspectiveProjection
 
