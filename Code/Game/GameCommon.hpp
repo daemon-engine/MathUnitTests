@@ -3,8 +3,6 @@
 //----------------------------------------------------------------------------------------------------
 #pragma once
 
-class BitmapFont;
-extern BitmapFont* g_theBitmapFont;
 /////////////////////////////////////////////////////////////////////////////////////////////////
 //
 //	DO NOT MODIFY ANY CODE BELOW HERE WITHOUT EXPRESS PERMISSION FROM YOUR PROFESSOR

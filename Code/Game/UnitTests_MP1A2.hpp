@@ -54,8 +54,8 @@ void RunTests_MP1A2();
 #define Function_GetDistanceSquared3D		GetDistanceSquared3D
 #define Function_GetDistanceXYSquared3D		GetDistanceXYSquared3D
 
-#define Function_DoDiscsOverlap				DoDiscsOverlap
-#define Function_DoSpheresOverlap			DoSpheresOverlap
+#define Function_DoDiscsOverlap				DoDiscsOverlap2D
+#define Function_DoSpheresOverlap			DoSpheresOverlap3D
 
 #define Vec2_MakeFromPolarDegrees			MakeFromPolarDegrees
 #define Vec2_MakeFromPolarRadians			MakeFromPolarRadians
