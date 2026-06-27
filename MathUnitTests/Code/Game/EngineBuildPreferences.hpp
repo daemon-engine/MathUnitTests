@@ -1,3 +1,4 @@
+#pragma once
 //-----------------------------------------------------------------------------------------------
 // EngineBuildPreferences.hpp
 //
@@ -9,4 +10,5 @@
 //
 
 #define ENGINE_DISABLE_AUDIO	// (If uncommented) Disables AudioSystem code and fmod linkage.
+#define ENGINE_DISABLE_SCRIPT	// (If uncommented) Disables ScriptSystem code and V8 linkage.
 // #define ENGINE_DEBUG_RENDER
